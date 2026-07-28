@@ -1,10 +1,13 @@
 {
     'name': 'Rhema Madagascar Website',
-    'version': '18.0.1.0.14',
-    'summary': 'Custom header and footer templates for the Rhema Madagascar website',
+    'version': '18.0.1.1.1',
+    'summary': 'Custom header, footer and home page for the Rhema Madagascar website',
     'description': """
 Adds a Rhema Madagascar branded header and footer, selectable from the website
 builder's Header/Footer Template option, alongside the standard Odoo templates.
+
+Also provides the home page sections (hero, feature cards, verse of the day) as
+website snippets, and uses them as the default home page content.
 """,
     'author': 'Henintsoa Moria aka Pops',
     'category': 'Custom/Rhema Mada',
@@ -12,6 +15,8 @@ builder's Header/Footer Template option, alongside the standard Odoo templates.
     'data': [
         'views/header_templates.xml',
         'views/footer_templates.xml',
+        'views/homepage_templates.xml',
+        'views/snippets.xml',
         'views/snippet_options.xml',
     ],
     'assets': {
