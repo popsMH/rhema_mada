@@ -9,9 +9,9 @@
                     <div class="row">
                         <div class="col-lg-4 pt24 pb24">
                             <h5 class="mb-3">Rhema Madagasikara</h5>
-                            <p>Fiangonana mitory ny Filazantsara amin'ny alalan'ny onjam-peo sy ny fiaraha-monina.</p>
+                            <p>A church that proclaims the Gospel through radio and community engagement.</p>
                             <div class="s_social_media text-start o_not_editable" data-snippet="s_social_media" data-name="Social Media" contenteditable="false">
-                                <h5 class="s_social_media_title d-none" contenteditable="true">Araho izahay</h5>
+                                <h5 class="s_social_media_title d-none" contenteditable="true">Follow us</h5>
                                 <a href="/website/social/facebook" class="s_social_media_facebook" target="_blank" aria-label="Facebook">
                                     <i class="fa fa-facebook rounded-circle shadow-sm o_editable_media"/>
                                 </a>
@@ -23,8 +23,9 @@
                                 </a>
                             </div>
                         </div>
-                        <div class="col-lg-3 offset-lg-1 pt24 pb24">
-                            <h5 class="mb-3">Rohy</h5>
+                        <!-- <div class="col-lg-3 offset-lg-1 pt24 pb24"> -->
+                        <div class="col-lg-4 pt24 pb24">
+                            <!-- <h5 class="mb-3">Rohy</h5>
                             <ul class="list-unstyled">
                                 <li><a href="/">Fandraisana</a></li>
                                 <t t-foreach="website.menu_id.child_id" t-as="submenu">
@@ -32,12 +33,12 @@
                                         <a t-att-href="submenu.url" t-esc="submenu.name"/>
                                     </li>
                                 </t>
-                            </ul>
+                            </ul> -->
                         </div>
                         <div class="col-lg-4 pt24 pb24">
-                            <h5 class="mb-3">Mifandray aminay</h5>
+                            <h5 class="mb-3">Contact us</h5>
                             <ul class="list-unstyled">
-                                <li><i class="fa fa-map-marker fa-fw me-2"/><span>Antananarivo, Madagasikara</span></li>
+                                <li><i class="fa fa-map-marker fa-fw me-2"/><span>Ambositra, Madagasikara</span></li>
                                 <li><i class="fa fa-envelope fa-fw me-2"/><span><a href="mailto:contact@rhemamada.org">contact@rhemamada.org</a></span></li>
                                 <li><i class="fa fa-phone fa-fw me-2"/><span class="o_force_ltr"><a href="tel:+261000000000">+261 00 000 00 00</a></span></li>
                             </ul>
@@ -45,6 +46,24 @@
                     </div>
                 </div>
             </section>
+        </div>
+    </xpath>
+
+    <!--
+        The o_footer_copyright class and the o_footer_copyright_name span are
+        both kept: core inherits target them by class (website.footer_no_copyright
+        toggles the builder option, website.footer_copyright_company_name is
+        always active) and would break on a replacement that dropped them.
+    -->
+    <xpath expr="//div[hasclass('o_footer_copyright')]" position="replace">
+        <div t-if="not no_copyright" class="o_footer_copyright o_footer_rhema_copyright" data-name="Copyright">
+            <div class="container py-4 text-center">
+                <p class="mb-1">
+                    <span class="o_footer_copyright_name">&#169; <t t-nocache="The footer is cached per website, so the year would otherwise freeze."><t t-esc="datetime.datetime.now().year"/></t> Rhema Madagascar Church.</span>
+                    <i class="fa fa-heart o_footer_rhema_heart" aria-hidden="true"/>
+                </p>
+                <p class="o_footer_rhema_tagline mb-0">Spreading the Word of God with love.</p>
+            </div>
         </div>
     </xpath>
 </template>

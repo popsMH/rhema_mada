@@ -7,27 +7,48 @@
     so the active item is recomputed on every request, the same way the
     language selector handles the active language.
 -->
+<template id="rhema_nav_link" name="Rhema Header Nav Item">
+    <li class="nav-item">
+        <t t-set="_rhema_active" t-value="_rhema_url == _rhema_current_path"/>
+        <a t-att-href="url_for(_rhema_url)"
+           t-attf-class="nav-link o_header_rhema_link #{_rhema_active and 'o_header_rhema_link_active'}">
+            <img t-attf-src="/rm_website/static/src/img/icon_#{_rhema_icon}_#{'white' if _rhema_active else 'blue'}.png"
+                 alt="" class="o_header_rhema_link_icon"/>
+            <t t-out="0"/>
+        </a>
+    </li>
+</template>
+
+<!--
+    Each label is passed as the t-call body rather than carried in a t-value
+    list: the translation exporter only reads text nodes and a fixed set of
+    attributes, so labels held inside an expression never reach the .po files.
+-->
 <template id="rhema_nav_links" name="Rhema Header Nav Links">
     <t t-nocache="The active nav item depends on the page being rendered.">
-        <t t-set="_rhema_nav_items" t-value="[
-            ('/', 'home', 'Home'),
-            ('/baiboly', 'bible', 'Bible'),
-            ('/fijoroana-vavolombelona', 'testimonies', 'Testimonies'),
-            ('/radio', 'radio', 'Radio'),
-        ]"/>
         <!-- Odoo reroutes frontend requests with the language prefix stripped,
              so the current path is always compared against the bare URL. -->
         <t t-set="_rhema_current_path" t-value="request.httprequest.path.rstrip('/') or '/'"/>
-        <li t-foreach="_rhema_nav_items" t-as="rhema_nav_item" class="nav-item">
-            <t t-set="_rhema_url" t-value="url_for(rhema_nav_item[0])"/>
-            <t t-set="_rhema_active" t-value="rhema_nav_item[0] == _rhema_current_path"/>
-            <a t-att-href="_rhema_url"
-               t-attf-class="nav-link o_header_rhema_link #{_rhema_active and 'o_header_rhema_link_active'}">
-                <img t-attf-src="/rm_website/static/src/img/icon_#{rhema_nav_item[1]}_#{'white' if _rhema_active else 'blue'}.png"
-                     alt="" class="o_header_rhema_link_icon"/>
-                <t t-esc="rhema_nav_item[2]"/>
-            </a>
-        </li>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/"/>
+            <t t-set="_rhema_icon" t-valuef="home"/>
+            Home
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/baiboly"/>
+            <t t-set="_rhema_icon" t-valuef="bible"/>
+            Bible
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/fijoroana-vavolombelona"/>
+            <t t-set="_rhema_icon" t-valuef="testimonies"/>
+            Testimonies
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/radio"/>
+            <t t-set="_rhema_icon" t-valuef="radio"/>
+            Radio
+        </t>
     </t>
 </template>
 

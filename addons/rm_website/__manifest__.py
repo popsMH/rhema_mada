@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Website',
-    'version': '18.0.1.0.10',
+    'version': '18.0.1.0.14',
     'summary': 'Custom header and footer templates for the Rhema Madagascar website',
     'description': """
 Adds a Rhema Madagascar branded header and footer, selectable from the website
