@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="template_footer_rhema" inherit_id="website.layout" name="Rhema" active="False">
+    <xpath expr="//div[@id='footer']" position="replace">
+        <div id="footer" class="oe_structure oe_structure_solo o_footer_rhema" t-ignore="true" t-if="not no_footer">
+            <section class="s_text_block pt40 pb16" data-snippet="s_text_block" data-name="Text">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 pt24 pb24">
+                            <h5 class="mb-3">Rhema Madagasikara</h5>
+                            <p>Fiangonana mitory ny Filazantsara amin'ny alalan'ny onjam-peo sy ny fiaraha-monina.</p>
+                            <div class="s_social_media text-start o_not_editable" data-snippet="s_social_media" data-name="Social Media" contenteditable="false">
+                                <h5 class="s_social_media_title d-none" contenteditable="true">Araho izahay</h5>
+                                <a href="/website/social/facebook" class="s_social_media_facebook" target="_blank" aria-label="Facebook">
+                                    <i class="fa fa-facebook rounded-circle shadow-sm o_editable_media"/>
+                                </a>
+                                <a href="/website/social/youtube" class="s_social_media_youtube" target="_blank" aria-label="YouTube">
+                                    <i class="fa fa-youtube-play rounded-circle shadow-sm o_editable_media"/>
+                                </a>
+                                <a href="/website/social/instagram" class="s_social_media_instagram" target="_blank" aria-label="Instagram">
+                                    <i class="fa fa-instagram rounded-circle shadow-sm o_editable_media"/>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 offset-lg-1 pt24 pb24">
+                            <h5 class="mb-3">Rohy</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="/">Fandraisana</a></li>
+                                <t t-foreach="website.menu_id.child_id" t-as="submenu">
+                                    <li t-if="submenu.is_visible">
+                                        <a t-att-href="submenu.url" t-esc="submenu.name"/>
+                                    </li>
+                                </t>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4 pt24 pb24">
+                            <h5 class="mb-3">Mifandray aminay</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fa fa-map-marker fa-fw me-2"/><span>Antananarivo, Madagasikara</span></li>
+                                <li><i class="fa fa-envelope fa-fw me-2"/><span><a href="mailto:contact@rhemamada.org">contact@rhemamada.org</a></span></li>
+                                <li><i class="fa fa-phone fa-fw me-2"/><span class="o_force_ltr"><a href="tel:+261000000000">+261 00 000 00 00</a></span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </xpath>
+</template>
+
+</odoo>
