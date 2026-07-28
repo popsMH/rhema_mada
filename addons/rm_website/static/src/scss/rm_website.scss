@@ -149,3 +149,197 @@
         animation: none;
     }
 }
+
+// The warm page gradient is site-wide in the design, so it sits on the wrapper
+// rather than on any single page.
+#wrapwrap {
+    background: linear-gradient(135deg, #FFF7ED 0%, #FFFBEB 50%, #FEFCE8 100%);
+}
+
+.o_rhema_hero {
+    border-radius: 24px;
+
+    .o_rhema_hero_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_hero_overlay {
+        background: linear-gradient(135deg, rgba(26, 26, 46, .92), rgba(26, 26, 46, .82) 45%, rgba(243, 156, 18, .88));
+    }
+
+    .o_rhema_hero_body {
+        max-width: 900px;
+        gap: 22px;
+        padding: 104px 24px;
+    }
+
+    .o_rhema_hero_title {
+        margin: 0;
+        color: #fff;
+        font-size: 39px;
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -.01em;
+    }
+
+    .o_rhema_hero_subtitle {
+        margin: 0;
+        max-width: 640px;
+        color: rgba(255, 255, 255, .9);
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    .o_rhema_hero_photo {
+        width: 100%;
+        max-width: 760px;
+        height: 256px;
+        margin-top: 8px;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, .5);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_hero {
+        border-radius: 18px;
+
+        .o_rhema_hero_body {
+            gap: 16px;
+            padding: 56px 16px;
+        }
+
+        .o_rhema_hero_title {
+            font-size: 30px;
+        }
+
+        .o_rhema_hero_subtitle {
+            font-size: 18px;
+        }
+
+        .o_rhema_hero_photo {
+            height: 180px;
+        }
+    }
+}
+
+.o_rhema_fcard {
+    gap: 16px;
+    padding: 26px;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, .1);
+    border-radius: 14px;
+    color: #1A1A2E;
+    text-decoration: none;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+
+    &:hover, &:focus-visible {
+        color: #1A1A2E;
+        text-decoration: none;
+        border-color: rgba(243, 156, 18, .5);
+        box-shadow: 0 25px 40px -12px rgba(0, 0, 0, .18);
+        transform: translateY(-8px);
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+
+    .o_rhema_fcard_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        background-color: rgba(243, 156, 18, .1);
+        color: #F39C12;
+    }
+
+    .o_rhema_fcard_title {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 600;
+        color: #1A1A2E;
+    }
+
+    .o_rhema_fcard_desc {
+        margin: 0;
+        color: #6B6B7B;
+        font-size: 18px;
+        line-height: 1.55;
+    }
+
+    .o_rhema_fcard_cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 17px;
+        font-weight: 500;
+        color: #1A1A2E;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_fcard {
+        transition: none;
+
+        &:hover, &:focus-visible {
+            transform: none;
+        }
+    }
+}
+
+.o_rhema_verse {
+    padding: 34px 24px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #F39C12, #f59e0b);
+    color: #fff;
+
+    .o_rhema_verse_blob {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, .06);
+        pointer-events: none;
+    }
+
+    .o_rhema_verse_blob_top {
+        top: -128px;
+        right: -128px;
+        width: 256px;
+        height: 256px;
+    }
+
+    .o_rhema_verse_blob_bottom {
+        bottom: -96px;
+        left: -96px;
+        width: 192px;
+        height: 192px;
+    }
+
+    .o_rhema_verse_body {
+        gap: 14px;
+    }
+
+    .o_rhema_verse_label, .o_rhema_verse_ref {
+        margin: 0;
+        color: #FFE9C7;
+        font-size: 18px;
+    }
+
+    .o_rhema_verse_quote {
+        margin: 0;
+        max-width: 760px;
+        font-size: 21px;
+        font-style: italic;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_verse .o_rhema_verse_quote {
+        font-size: 19px;
+    }
+}
