@@ -1,0 +1,709 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_bible
+#
+msgid ""
+msgstr ""
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "%(book)s Chapter %(chapter)s"
+msgstr "%(book)s Toko %(chapter)s"
+
+#. module: rm_bible
+#. odoo-python
+#: code:addons/rm_bible/models/rm_bible_verse.py:0
+msgid "%(book)s does not have a chapter %(chapter)s."
+msgstr "Tsy manana toko %(chapter)s ny %(book)s."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ch
+msgid "1 Chronicles"
+msgstr "1 Tantara"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1co
+msgid "1 Corinthians"
+msgstr "1 Korintiana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1jn
+msgid "1 John"
+msgstr "1 Jaona"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ki
+msgid "1 Kings"
+msgstr "1 Mpanjaka"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1pe
+msgid "1 Peter"
+msgstr "1 Petera"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1sa
+msgid "1 Samuel"
+msgstr "1 Samoela"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1th
+msgid "1 Thessalonians"
+msgstr "1 Tesaloniana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ti
+msgid "1 Timothy"
+msgstr "1 Timoty"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ch
+msgid "2 Chronicles"
+msgstr "2 Tantara"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2co
+msgid "2 Corinthians"
+msgstr "2 Korintiana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2jn
+msgid "2 John"
+msgstr "2 Jaona"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ki
+msgid "2 Kings"
+msgstr "2 Mpanjaka"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2pe
+msgid "2 Peter"
+msgstr "2 Petera"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2sa
+msgid "2 Samuel"
+msgstr "2 Samoela"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2th
+msgid "2 Thessalonians"
+msgstr "2 Tesaloniana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ti
+msgid "2 Timothy"
+msgstr "2 Timoty"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_3jn
+msgid "3 John"
+msgstr "3 Jaona"
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_book_code_uniq
+msgid "A Bible book with this code already exists."
+msgstr "Efa misy bokin'ny Baiboly manana io kaody io."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_act
+msgid "Acts"
+msgstr "Asan'ny Apostoly"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_amo
+msgid "Amos"
+msgstr "Amosa"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_book
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "Bible Book"
+msgstr "Bokin'ny Baiboly"
+
+#. module: rm_bible
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_book
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_list
+msgid "Bible Books"
+msgstr "Bokin'ny Baiboly"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.snippets
+msgid "Bible Reader"
+msgstr "Mpamaky Baiboly"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_verse
+msgid "Bible Verse"
+msgstr "Andininin'ny Baiboly"
+
+#. module: rm_bible
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_verse
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_list
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Bible Verses"
+msgstr "Andininin'ny Baiboly"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__book_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Book"
+msgstr "Boky"
+
+#. module: rm_bible
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_book
+msgid "Books"
+msgstr "Boky"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__chapter
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Chapter"
+msgstr "Toko"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__chapter_count
+msgid "Chapters"
+msgstr "Toko"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Chapters that already hold text are marked with a dot"
+msgstr "Voamarika teboka ny toko efa misy soratra"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Chapters that already hold text are marked with a dot."
+msgstr "Voamarika teboka ny toko efa misy soratra."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__code
+msgid "Code"
+msgstr "Kaody"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_col
+msgid "Colossians"
+msgstr "Kolosiana"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__create_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__create_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_dan
+msgid "Daniel"
+msgstr "Daniela"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_deu
+msgid "Deuteronomy"
+msgstr "Deoteronomia"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__display_name
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ecc
+msgid "Ecclesiastes"
+msgstr "Mpitoriteny"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_eph
+msgid "Ephesians"
+msgstr "Efesiana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_est
+msgid "Esther"
+msgstr "Estera"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_exo
+msgid "Exodus"
+msgstr "Eksodosy"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ezk
+msgid "Ezekiel"
+msgstr "Ezekiela"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ezr
+msgid "Ezra"
+msgstr "Ezra"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_jhn_3_17
+msgid ""
+"For God sent not his Son into the world to condemn the world; but that the "
+"world through him might be saved."
+msgstr "Fa Andriamanitra tsy naniraka ny Zanaka ho amin'izao tontolo izao hitsara izao tontolo izao, fa mba hamonjy izao tontolo izao amin'ny alalany."
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_jhn_3_16
+msgid ""
+"For God so loved the world, that he gave his only begotten Son, that "
+"whosoever believeth in him should not perish, but have everlasting life."
+msgstr "Fa toy izao no nitiavan'Andriamanitra izao tontolo izao: nomeny ny Zanani-lahy Tokana, mba tsy ho very izay rehetra mino Azy, fa hanana fiainana mandrakizay."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_gal
+msgid "Galatians"
+msgstr "Galatiana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_gen
+msgid "Genesis"
+msgstr "Genesisy"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Group By"
+msgstr "Sokajy"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hab
+msgid "Habakkuk"
+msgstr "Habakoka"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hag
+msgid "Haggai"
+msgstr "Hagay"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_2
+msgid ""
+"He maketh me to lie down in green pastures: he leadeth me beside the still "
+"waters."
+msgstr "Mampisandratra ahy eny amin'ny ahitra maitso Izy, mitarika ahy eo amoron'ny rano mandry fahizay,"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_3
+msgid ""
+"He restoreth my soul: he leadeth me in the paths of righteousness for his "
+"name's sake."
+msgstr "Mamelombelona ny fanahiko; mitarika ahy amin'ny lalan'ny fahamarinana noho ny anarany Izy."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_heb
+msgid "Hebrews"
+msgstr "Hebreo"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hos
+msgid "Hosea"
+msgstr "Hosea"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__id
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__id
+msgid "ID"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_isa
+msgid "Isaiah"
+msgstr "Isaia"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "JHN"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jas
+msgid "James"
+msgstr "Jakoba"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jer
+msgid "Jeremiah"
+msgstr "Jeremia"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_jhn_3_3
+msgid ""
+"Jesus answered and said unto him, Verily, verily, I say unto thee, Except a "
+"man be born again, he cannot see the kingdom of God."
+msgstr "Jesosy namaly ka nanao taminy hoe: Lazaiko aminao marina dia marina tokoa: Raha tsy ateraka indray ny olona, dia tsy mahazo mahita ny fanjakan'Andriamanitra izy."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_job
+msgid "Job"
+msgstr "Joba"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jol
+msgid "Joel"
+msgstr "Joela"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jhn
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "John"
+msgstr "Jaona"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jon
+msgid "Jonah"
+msgstr "Jona"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jos
+msgid "Joshua"
+msgstr "Josoa"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jud
+msgid "Jude"
+msgstr "Joda"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jdg
+msgid "Judges"
+msgstr "Mpitsara"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_lam
+msgid "Lamentations"
+msgstr "Fitomaniana"
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_book__code
+msgid ""
+"Language independent identifier of the book, e.g. JHN for John. Use it when "
+"importing verses so the import does not depend on the language the book "
+"names were loaded in."
+msgstr "Famantarana tsy miankina amin'ny fiteny ho an'ny boky, ohatra JHN ho an'i Jaona. Ampiasao rehefa manafatra andininy mba tsy hiankina amin'ny fiteny nampidirana ny anaran'ny boky ny fanafarana."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__write_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__write_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_lev
+msgid "Leviticus"
+msgstr "Levitikosy"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_luk
+msgid "Luke"
+msgstr "Lioka"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mal
+msgid "Malachi"
+msgstr "Malakia"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mrk
+msgid "Mark"
+msgstr "Marka"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mat
+msgid "Matthew"
+msgstr "Matio"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mic
+msgid "Micah"
+msgstr "Mika"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_nam
+msgid "Nahum"
+msgstr "Nahoma"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__name
+msgid "Name"
+msgstr "Anarana"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Navigation"
+msgstr "Fifindrana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_neh
+msgid "Nehemiah"
+msgstr "Nehemia"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_book__testament__new
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "New Testament"
+msgstr "Testamenta Vaovao"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "No Bible book has been loaded yet."
+msgstr "Mbola tsy misy bokin'ny Baiboly voampiditra."
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "No verse matches your search."
+msgstr "Tsy misy andininy mifanaraka amin'ny fikarohanao."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_num
+msgid "Numbers"
+msgstr "Nomery"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_oba
+msgid "Obadiah"
+msgstr "Obadia"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_book__testament__old
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Old Testament"
+msgstr "Testamenta Taloha"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Only the first results are shown. Refine your search."
+msgstr "Ny valiny voalohany ihany no aseho. Fintino ny fikarohanao."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_phm
+msgid "Philemon"
+msgstr "Filemona"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_php
+msgid "Philippians"
+msgstr "Filipiana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_pro
+msgid "Proverbs"
+msgstr "Ohabolana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_psa
+msgid "Psalms"
+msgstr "Salamo"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Read and explore Holy Scripture"
+msgstr "Mamaky sy mijery ny Soratra Masina"
+
+#. module: rm_bible
+#: model:ir.ui.view,website_meta_description:rm_bible.bible_page_ir_ui_view
+msgid "Read and explore Holy Scripture on the Rhema Madagascar website."
+msgstr "Mamaky sy mijery ny Soratra Masina ao amin'ny tranonkalan'ny Rhema Madagasikara."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__reference
+msgid "Reference"
+msgstr "Fanovozana"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Results for \"%s\""
+msgstr "Valin'ny fikarohana \"%s\""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rev
+msgid "Revelation"
+msgstr "Apokalypsy"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rom
+msgid "Romans"
+msgstr "Romana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rut
+msgid "Ruth"
+msgstr "Rota"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Search"
+msgstr "Fikarohana"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Search for a verse..."
+msgstr "Mitadiava andininy..."
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Select a book and chapter to start reading"
+msgstr "Mifidiana boky sy toko iray mba hanombohana ny famakiana"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__sequence
+msgid "Sequence"
+msgstr "Filaharana"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_sng
+msgid "Song of Solomon"
+msgstr "Tononkiran'i Solomona"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_6
+msgid ""
+"Surely goodness and mercy shall follow me all the days of my life: and I "
+"will dwell in the house of the LORD for ever."
+msgstr "Eny tokoa, hanaraka ahy amin'ny andro rehetra hiainako ny zava-tsoa sy ny famindram-po; ary hitoetra ao an-tranon'i Jehovah aho mandrakizay."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__testament
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__testament
+msgid "Testament"
+msgstr "Testamenta"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__text
+msgid "Text"
+msgstr "Soratra"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Text available"
+msgstr "Misy soratra"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "The Bible could not be loaded. Please try again later."
+msgstr "Tsy afaka nalaina ny Baiboly. Andramo indray azafady."
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_1
+msgid "The LORD is my shepherd; I shall not want."
+msgstr "Jehovah no Mpiandry ahy, ka tsy hanan-java-mahory aho."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_chapter_positive
+msgid "The chapter number must be positive."
+msgstr "Tsy maintsy positif ny laharan'ny toko."
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_jhn_3_2
+msgid ""
+"The same came to Jesus by night, and said unto him, Rabbi, we know that thou"
+" art a teacher come from God: for no man can do these miracles that thou "
+"doest, except God be with him."
+msgstr "Izy nankao amin'i Jesosy nony alina ka nanao taminy hoe: Raby o, fantatray fa mpampianatra avy amin'Andriamanitra Hianao; fa tsy misy mahay manao izao famantarana ataonao izao, raha tsy Andriamanitra no momba azy."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_number_positive
+msgid "The verse number must be positive."
+msgstr "Tsy maintsy positif ny laharan'ny andininy."
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_jhn_3_1
+msgid ""
+"There was a man of the Pharisees, named Nicodemus, a ruler of the Jews."
+msgstr "Ary nisy Fariseo anankiray atao hoe Nikodemosy, isan'ny Synedriona;"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "This chapter has not been loaded yet."
+msgstr "Mbola tsy voampiditra ity toko ity."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_verse_uniq
+msgid "This verse already exists for that book and chapter."
+msgstr "Efa misy io andininy io ao amin'io boky sy toko io."
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_5
+msgid ""
+"Thou preparest a table before me in the presence of mine enemies: thou "
+"anointest my head with oil; my cup runneth over."
+msgstr "Mamelatra latabatra eo anoloako eo imason'ny fahavaloko Hianao; manosotra diloilo ny lohako Hianao; ny kapoakako dia feno mihoatra."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_tit
+msgid "Titus"
+msgstr "Titosy"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__number
+msgid "Verse"
+msgstr "Andininy"
+
+#. module: rm_bible
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_verse
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__verse_ids
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "Verses"
+msgstr "Andininy"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__verse_count
+msgid "Verses Loaded"
+msgstr "Andininy voampiditra"
+
+#. module: rm_bible
+#: model:rm.bible.verse,text:rm_bible.verse_psa_23_4
+msgid ""
+"Yea, though I walk through the valley of the shadow of death, I will fear no"
+" evil: for thou art with me; thy rod and thy staff they comfort me."
+msgstr "Eny, na dia mandeha mamaky ny lohasahan'ny aloky ny fahafatesana aza aho, dia tsy hatahotra ny loza, satria Hianao no amiko; ny tsorakazonao sy ny tehinao no mahafa-tahotra ahy."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_zec
+msgid "Zechariah"
+msgstr "Zakaria"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_zep
+msgid "Zephaniah"
+msgstr "Zefania"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.snippets
+msgid "bible, scripture, reader, verse, chapter, book, baiboly, church"
+msgstr ""

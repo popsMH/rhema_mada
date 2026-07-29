@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_bible_book_list" model="ir.ui.view">
+    <field name="name">rm.bible.book.list</field>
+    <field name="model">rm.bible.book</field>
+    <field name="arch" type="xml">
+        <list string="Bible Books">
+            <field name="sequence" widget="handle"/>
+            <field name="code"/>
+            <field name="name"/>
+            <field name="testament"/>
+            <field name="chapter_count"/>
+            <field name="verse_count"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_book_form" model="ir.ui.view">
+    <field name="name">rm.bible.book.form</field>
+    <field name="model">rm.bible.book</field>
+    <field name="arch" type="xml">
+        <form string="Bible Book">
+            <sheet>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="John"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="code" placeholder="JHN"/>
+                        <field name="testament"/>
+                    </group>
+                    <group>
+                        <field name="chapter_count"/>
+                        <field name="verse_count"/>
+                        <field name="sequence"/>
+                    </group>
+                </group>
+                <notebook>
+                    <page string="Verses" name="verses">
+                        <field name="verse_ids">
+                            <list editable="bottom">
+                                <field name="chapter"/>
+                                <field name="number"/>
+                                <field name="text"/>
+                            </list>
+                        </field>
+                    </page>
+                </notebook>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_bible_verse_list" model="ir.ui.view">
+    <field name="name">rm.bible.verse.list</field>
+    <field name="model">rm.bible.verse</field>
+    <field name="arch" type="xml">
+        <list string="Bible Verses" editable="bottom">
+            <field name="book_id"/>
+            <field name="chapter"/>
+            <field name="number"/>
+            <field name="text"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_verse_search" model="ir.ui.view">
+    <field name="name">rm.bible.verse.search</field>
+    <field name="model">rm.bible.verse</field>
+    <field name="arch" type="xml">
+        <search string="Bible Verses">
+            <field name="text"/>
+            <field name="book_id"/>
+            <field name="chapter"/>
+            <filter name="old_testament" string="Old Testament" domain="[('testament', '=', 'old')]"/>
+            <filter name="new_testament" string="New Testament" domain="[('testament', '=', 'new')]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_book" string="Book" context="{'group_by': 'book_id'}"/>
+                <filter name="group_by_chapter" string="Chapter" context="{'group_by': 'chapter'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_bible_book" model="ir.actions.act_window">
+    <field name="name">Books</field>
+    <field name="res_model">rm.bible.book</field>
+    <field name="view_mode">list,form</field>
+</record>
+
+<record id="action_rm_bible_verse" model="ir.actions.act_window">
+    <field name="name">Verses</field>
+    <field name="res_model">rm.bible.verse</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_bible_verse_search"/>
+</record>
+
+<!-- Under the Website app's Site > Content menu, next to Pages and Media. -->
+<menuitem id="menu_rm_bible_book" name="Bible Books" parent="website.menu_content" action="action_rm_bible_book" sequence="80"/>
+<menuitem id="menu_rm_bible_verse" name="Bible Verses" parent="website.menu_content" action="action_rm_bible_verse" sequence="81"/>
+
+</odoo>
