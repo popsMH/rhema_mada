@@ -108,6 +108,7 @@ msgstr "Efa misy dikan-teny Baiboly manana io kaody io."
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__active
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__active
 msgid "Active"
 msgstr "Mavitrika"
 
@@ -167,6 +168,8 @@ msgstr "Dikan-teny Baiboly"
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__book_id
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__book_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
 msgid "Book"
 msgstr "Boky"
 
@@ -179,6 +182,7 @@ msgstr "Boky"
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__chapter
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__chapter
 msgid "Chapter"
 msgstr "Toko"
 
@@ -271,6 +275,7 @@ msgstr "Genesisy"
 
 #. module: rm_bible
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
 msgid "Group By"
 msgstr "Sokajy"
 
@@ -539,6 +544,7 @@ msgstr "Mamaky sy mijery ny Soratra Masina ao amin'ny tranonkalan'ny Rhema Madag
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__reference
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__reference
 msgid "Reference"
 msgstr "Fanovozana"
 
@@ -586,6 +592,7 @@ msgstr "Mifidiana boky sy toko iray mba hanombohana ny famakiana"
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__sequence
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__sequence
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__sequence
 msgid "Sequence"
 msgstr "Filaharana"
 
@@ -607,6 +614,8 @@ msgstr "Testamenta"
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__text
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__text_preview
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
 msgid "Text"
 msgstr "Soratra"
 
@@ -618,6 +627,7 @@ msgstr "Tsy afaka nalaina ny Baiboly. Andramo indray azafady."
 
 #. module: rm_bible
 #: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_chapter_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_chapter_positive
 msgid "The chapter number must be positive."
 msgstr "Tsy maintsy positif ny laharan'ny toko."
 
@@ -629,6 +639,7 @@ msgstr "Misy boky tsy fantatra ao amin'ny rakitry ny %(name)s: %(codes)s."
 
 #. module: rm_bible
 #: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_number_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_number_positive
 msgid "The verse number must be positive."
 msgstr "Tsy maintsy positif ny laharan'ny andininy."
 
@@ -658,6 +669,7 @@ msgstr "Titosy"
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__number
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__number
 msgid "Verse"
 msgstr "Andininy"
 
@@ -719,3 +731,92 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
 msgid "kjv"
 msgstr ""
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_daily_verse
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_daily_verse
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_daily_verse
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_list
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Verse of the Day"
+msgstr "Andininin'ny andro"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__date
+msgid "Pinned On"
+msgstr "Voatokana amin'ny"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Recurrence"
+msgstr "Famerenana"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__once
+msgid "That date only"
+msgstr "Amin'io daty io ihany"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__yearly
+msgid "Every year"
+msgstr "Isan-taona"
+
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_reference_uniq
+msgid "This verse is already in the rotation."
+msgstr "Efa ao amin'ny fihodinana io andininy io."
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "In the Rotation"
+msgstr "Ao amin'ny fihodinana"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Pinned to a Date"
+msgstr "Voatokana amin'ny daty"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+msgid "Archived"
+msgstr "Voatahiry"
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "Add a verse to the rotation"
+msgstr "Hanampy andininy ao amin'ny fihodinana"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__date
+msgid "Show this verse on that date instead of the rotation. Leave empty to let it take its turn in the daily rotation."
+msgstr "Asehoy amin'io daty io io andininy io fa tsy ny fihodinana. Avelao foana raha tianao halefa amin'ny fihodinana isan'andro izy."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Whether the pinned date is a one-off or comes back every year, as Christmas does."
+msgstr "Raha indray mandeha ihany ny daty voatokana na miverina isan-taona, toy ny Krismasy."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__text_preview
+msgid "The verse as it reads in the language you are working in. Empty means the version of that language has no text for this reference."
+msgstr "Ny andininy araka ny fiteny iasanao. Raha foana dia tsy misy soratra ho an'io andininy io ao amin'ny dikan-teny amin'io fiteny io."
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "The home page shows one of these each day, the same one for every visitor, in the language of the page. Leave the date empty to let a verse take its turn, or pin it to a date to reserve it for that day."
+msgstr "Ny pejy fandraisana dia mampiseho ny iray amin'ireto isan'andro, mitovy ho an'ny mpitsidika rehetra, amin'ny fitenin'ny pejy. Avelao foana ny daty mba handeha amin'ny fihodinana ny andininy, na tokano amin'ny daty iray mba hatokana ho amin'io andro io."

@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Website',
-    'version': '18.0.1.1.1',
+    'version': '18.0.1.2.0',
     'summary': 'Custom header, footer and home page for the Rhema Madagascar website',
     'description': """
 Adds a Rhema Madagascar branded header and footer, selectable from the website
@@ -11,7 +11,7 @@ website snippets, and uses them as the default home page content.
 """,
     'author': 'Henintsoa Moria aka Pops',
     'category': 'Custom/Rhema Mada',
-    'depends': ['rm_base', 'website'],
+    'depends': ['rm_base', 'rm_bible', 'website'],
     'data': [
         'views/header_templates.xml',
         'views/footer_templates.xml',
@@ -22,6 +22,7 @@ website snippets, and uses them as the default home page content.
     'assets': {
         'web.assets_frontend': [
             'rm_website/static/src/scss/rm_website.scss',
+            'rm_website/static/src/js/verse_of_the_day.js',
         ],
     },
     'installable': True,

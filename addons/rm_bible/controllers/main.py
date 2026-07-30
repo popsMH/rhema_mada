@@ -66,6 +66,16 @@ class RmBibleController(http.Controller):
             'verses': [{'number': verse.number, 'text': verse.text} for verse in verses],
         }
 
+    @http.route('/baiboly/verse-of-the-day', type='json', auth='public', website=True, readonly=True)
+    def bible_verse_of_the_day(self):
+        """Today's verse, for the home page banner.
+
+        Returns an empty payload rather than an error when nothing resolves: the
+        banner ships with a verse of its own and keeps showing it.
+        """
+        daily = request.env['rm.bible.daily.verse']
+        return daily._today_payload(daily._today(), request.env.lang)
+
     @http.route('/baiboly/search', type='json', auth='public', website=True, readonly=True)
     def bible_search(self, query):
         query = (query or '').strip()

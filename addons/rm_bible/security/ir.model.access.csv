@@ -11,3 +11,7 @@ access_rm_bible_verse_public,rm.bible.verse public,model_rm_bible_verse,base.gro
 access_rm_bible_verse_portal,rm.bible.verse portal,model_rm_bible_verse,base.group_portal,1,0,0,0
 access_rm_bible_verse_user,rm.bible.verse user,model_rm_bible_verse,base.group_user,1,0,0,0
 access_rm_bible_verse_editor,rm.bible.verse editor,model_rm_bible_verse,website.group_website_designer,1,1,1,1
+access_rm_bible_daily_verse_public,rm.bible.daily.verse public,model_rm_bible_daily_verse,base.group_public,1,0,0,0
+access_rm_bible_daily_verse_portal,rm.bible.daily.verse portal,model_rm_bible_daily_verse,base.group_portal,1,0,0,0
+access_rm_bible_daily_verse_user,rm.bible.daily.verse user,model_rm_bible_daily_verse,base.group_user,1,0,0,0
+access_rm_bible_daily_verse_editor,rm.bible.daily.verse editor,model_rm_bible_daily_verse,website.group_website_designer,1,1,1,1
