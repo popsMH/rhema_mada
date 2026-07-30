@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_bible_book_public,rm.bible.book public,model_rm_bible_book,base.group_public,1,0,0,0
+access_rm_bible_book_portal,rm.bible.book portal,model_rm_bible_book,base.group_portal,1,0,0,0
+access_rm_bible_book_user,rm.bible.book user,model_rm_bible_book,base.group_user,1,0,0,0
+access_rm_bible_book_editor,rm.bible.book editor,model_rm_bible_book,website.group_website_designer,1,1,1,1
+access_rm_bible_verse_public,rm.bible.verse public,model_rm_bible_verse,base.group_public,1,0,0,0
+access_rm_bible_verse_portal,rm.bible.verse portal,model_rm_bible_verse,base.group_portal,1,0,0,0
+access_rm_bible_verse_user,rm.bible.verse user,model_rm_bible_verse,base.group_user,1,0,0,0
+access_rm_bible_verse_editor,rm.bible.verse editor,model_rm_bible_verse,website.group_website_designer,1,1,1,1
