@@ -35,19 +35,3 @@ class RmBibleBook(models.Model):
         counts = {book.id: count for book, count in grouped}
         for record in self:
             record.verse_count = counts.get(record.id, 0)
-
-    def _chapters_with_text(self):
-        """Return the chapter numbers that already hold verses, per book id.
-
-        The reader marks those chapters in its dropdown so a visitor is not sent
-        to an empty chapter while the full Bible text has not been imported yet.
-        """
-        grouped = self.env['rm.bible.verse']._read_group(
-            [('book_id', 'in', self.ids)], ['book_id', 'chapter'],
-        )
-        result = {book_id: [] for book_id in self.ids}
-        for book, chapter in grouped:
-            result[book.id].append(chapter)
-        for chapters in result.values():
-            chapters.sort()
-        return result

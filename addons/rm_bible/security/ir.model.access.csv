@@ -1,4 +1,8 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_bible_version_public,rm.bible.version public,model_rm_bible_version,base.group_public,1,0,0,0
+access_rm_bible_version_portal,rm.bible.version portal,model_rm_bible_version,base.group_portal,1,0,0,0
+access_rm_bible_version_user,rm.bible.version user,model_rm_bible_version,base.group_user,1,0,0,0
+access_rm_bible_version_editor,rm.bible.version editor,model_rm_bible_version,website.group_website_designer,1,1,1,1
 access_rm_bible_book_public,rm.bible.book public,model_rm_bible_book,base.group_public,1,0,0,0
 access_rm_bible_book_portal,rm.bible.book portal,model_rm_bible_book,base.group_portal,1,0,0,0
 access_rm_bible_book_user,rm.bible.book user,model_rm_bible_book,base.group_user,1,0,0,0
