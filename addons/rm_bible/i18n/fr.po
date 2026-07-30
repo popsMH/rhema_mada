@@ -108,6 +108,7 @@ msgstr "Une version de la Bible avec ce code existe déjà."
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__active
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__active
 msgid "Active"
 msgstr "Actif"
 
@@ -167,6 +168,8 @@ msgstr "Versions de la Bible"
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__book_id
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__book_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
 msgid "Book"
 msgstr "Livre"
 
@@ -179,6 +182,7 @@ msgstr "Livres"
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__chapter
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__chapter
 msgid "Chapter"
 msgstr "Chapitre"
 
@@ -271,6 +275,7 @@ msgstr "Genèse"
 
 #. module: rm_bible
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
 msgid "Group By"
 msgstr "Regrouper par"
 
@@ -539,6 +544,7 @@ msgstr "Lisez et explorez les Saintes Écritures sur le site de Rhema Madagascar
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__reference
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__reference
 msgid "Reference"
 msgstr "Référence"
 
@@ -586,6 +592,7 @@ msgstr "Sélectionnez un livre et un chapitre pour commencer la lecture"
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__sequence
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__sequence
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__sequence
 msgid "Sequence"
 msgstr "Séquence"
 
@@ -607,6 +614,8 @@ msgstr "Testament"
 
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__text
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__text_preview
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
 msgid "Text"
 msgstr "Texte"
 
@@ -618,6 +627,7 @@ msgstr "La Bible n'a pas pu être chargée. Veuillez réessayer plus tard."
 
 #. module: rm_bible
 #: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_chapter_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_chapter_positive
 msgid "The chapter number must be positive."
 msgstr "Le numéro de chapitre doit être positif."
 
@@ -629,6 +639,7 @@ msgstr "Le fichier source de %(name)s référence des livres inconnus : %(codes)
 
 #. module: rm_bible
 #: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_number_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_number_positive
 msgid "The verse number must be positive."
 msgstr "Le numéro de verset doit être positif."
 
@@ -658,6 +669,7 @@ msgstr "Tite"
 #. module: rm_bible
 #: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__number
 #: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__number
 msgid "Verse"
 msgstr "Verset"
 
@@ -719,3 +731,92 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
 msgid "kjv"
 msgstr ""
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_daily_verse
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_daily_verse
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_daily_verse
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_list
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Verse of the Day"
+msgstr "Verset du jour"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__date
+msgid "Pinned On"
+msgstr "Épinglé le"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Recurrence"
+msgstr "Récurrence"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__once
+msgid "That date only"
+msgstr "Cette date uniquement"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__yearly
+msgid "Every year"
+msgstr "Chaque année"
+
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_reference_uniq
+msgid "This verse is already in the rotation."
+msgstr "Ce verset est déjà dans la rotation."
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "In the Rotation"
+msgstr "Dans la rotation"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Pinned to a Date"
+msgstr "Épinglé à une date"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+msgid "Archived"
+msgstr "Archivé"
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "Add a verse to the rotation"
+msgstr "Ajouter un verset à la rotation"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__date
+msgid "Show this verse on that date instead of the rotation. Leave empty to let it take its turn in the daily rotation."
+msgstr "Afficher ce verset à cette date plutôt que la rotation. Laissez vide pour qu'il prenne son tour dans la rotation quotidienne."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Whether the pinned date is a one-off or comes back every year, as Christmas does."
+msgstr "Indique si la date épinglée est ponctuelle ou revient chaque année, comme Noël."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__text_preview
+msgid "The verse as it reads in the language you are working in. Empty means the version of that language has no text for this reference."
+msgstr "Le verset tel qu'il se lit dans la langue dans laquelle vous travaillez. Vide signifie que la version de cette langue n'a pas de texte pour cette référence."
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "The home page shows one of these each day, the same one for every visitor, in the language of the page. Leave the date empty to let a verse take its turn, or pin it to a date to reserve it for that day."
+msgstr "La page d'accueil en affiche un chaque jour, le même pour tous les visiteurs, dans la langue de la page. Laissez la date vide pour qu'un verset prenne son tour, ou épinglez-le à une date pour la lui réserver."

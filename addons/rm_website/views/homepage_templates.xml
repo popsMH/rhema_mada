@@ -79,6 +79,14 @@
     </section>
 </template>
 
+<!--
+    The quote and its reference are replaced every day by
+    rm_website/static/src/js/verse_of_the_day.js from /baiboly/verse-of-the-day,
+    so the markup the builder saves never contains a frozen copy of one day's
+    verse. They ship with a verse of their own, which stays on screen whenever
+    the route cannot answer. The label above them stays editable so the client
+    can reword it.
+-->
 <template id="s_rhema_verse" name="Rhema Verse of the Day">
     <section class="s_rhema_verse pt24 pb32" data-snippet="s_rhema_verse" data-name="Rhema Verse of the Day">
         <div class="container">
@@ -87,8 +95,8 @@
                 <span class="o_rhema_verse_blob o_rhema_verse_blob_bottom"/>
                 <div class="o_rhema_verse_body position-relative d-flex flex-column align-items-center">
                     <p class="o_rhema_verse_label">Today's Verse</p>
-                    <blockquote class="o_rhema_verse_quote">"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."</blockquote>
-                    <p class="o_rhema_verse_ref">John 3:16</p>
+                    <blockquote class="o_rhema_verse_quote o_not_editable" data-oe-readonly="true">"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."</blockquote>
+                    <p class="o_rhema_verse_ref o_not_editable" data-oe-readonly="true">John 3:16</p>
                 </div>
             </div>
         </div>
