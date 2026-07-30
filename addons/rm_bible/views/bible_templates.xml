@@ -51,6 +51,16 @@
                             <div class="dropdown-menu o_rhema_bible_menu o_rhema_bible_chapter_menu"/>
                         </div>
 
+                        <div class="o_rhema_bible_field dropdown">
+                            <div class="o_rhema_bible_label">Verse</div>
+                            <button type="button" class="o_rhema_bible_select o_rhema_bible_verse_toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="Verse">
+                                <span class="o_rhema_bible_select_value"/>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                            <div class="dropdown-menu o_rhema_bible_menu o_rhema_bible_verse_menu"/>
+                        </div>
+
                         <div class="o_rhema_bible_field">
                             <div class="o_rhema_bible_label">Search</div>
                             <div class="o_rhema_bible_search position-relative">
@@ -64,12 +74,14 @@
 
                 <div class="col-lg-8">
                     <div class="o_rhema_bible_card">
-                        <h3 class="o_rhema_bible_card_title o_rhema_bible_reader_title"/>
+                        <h3 class="o_rhema_bible_card_title">
+                            <span class="o_rhema_bible_reader_title"/>
+                            <small class="o_rhema_bible_version_name"/>
+                        </h3>
                         <div class="o_rhema_bible_verses" aria-live="polite">
                             <div class="o_rhema_bible_empty d-flex flex-column align-items-center text-center">
                                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
                                 <p class="o_rhema_bible_empty_line">Select a book and chapter to start reading</p>
-                                <p class="o_rhema_bible_empty_hint">Chapters that already hold text are marked with a dot</p>
                             </div>
                         </div>
                     </div>

@@ -10,29 +10,52 @@ class RmBibleController(http.Controller):
     The reader is rendered client side so the snippet keeps working after the
     website builder flattens the page arch: only the static shell is ever saved,
     the book list and the verses always come from these routes.
+
+    Every route resolves the version from the language of the request, so the
+    English page reads the King James Version and the French one the Louis
+    Segond, each with its own versification.
     """
+
+    def _version(self):
+        return request.env['rm.bible.version']._for_lang(request.env.lang)
 
     @http.route('/baiboly/books', type='json', auth='public', website=True, readonly=True)
     def bible_books(self):
+        version = self._version()
         books = request.env['rm.bible.book'].search([])
-        chapters_with_text = books._chapters_with_text()
+        # How many chapters a book has depends on the version: the Malagasy 1865
+        # follows the Hebrew division, where Joel runs to 4 chapters and Malachi
+        # only to 3. Counting the loaded text keeps the reader honest about the
+        # version it is showing; rm.bible.book.chapter_count is the canonical
+        # count and only serves as a fallback.
+        chapters = {}
+        if version:
+            grouped = request.env['rm.bible.verse']._read_group(
+                [('version_id', '=', version.id)], ['book_id'], ['chapter:max'],
+            )
+            chapters = {book.id: count for book, count in grouped}
         return {
+            'version': {
+                'id': version.id,
+                'name': version.name,
+            } if version else None,
             'books': [{
                 'id': book.id,
                 'code': book.code,
                 'name': book.name,
                 'testament': book.testament,
-                'chapter_count': book.chapter_count,
-                'filled_chapters': chapters_with_text.get(book.id, []),
+                'chapter_count': chapters.get(book.id) or book.chapter_count,
             } for book in books],
         }
 
     @http.route('/baiboly/chapter', type='json', auth='public', website=True, readonly=True)
     def bible_chapter(self, book_id, chapter):
+        version = self._version()
         book = request.env['rm.bible.book'].browse(int(book_id)).exists()
-        if not book:
+        if not book or not version:
             return {'verses': []}
         verses = request.env['rm.bible.verse'].search([
+            ('version_id', '=', version.id),
             ('book_id', '=', book.id),
             ('chapter', '=', int(chapter)),
         ])
@@ -46,10 +69,12 @@ class RmBibleController(http.Controller):
     @http.route('/baiboly/search', type='json', auth='public', website=True, readonly=True)
     def bible_search(self, query):
         query = (query or '').strip()
-        if len(query) < 3:
+        version = self._version()
+        if len(query) < 3 or not version:
             return {'results': [], 'truncated': False}
         verses = request.env['rm.bible.verse'].search(
-            [('text', 'ilike', query)], limit=SEARCH_LIMIT + 1,
+            [('version_id', '=', version.id), ('text', 'ilike', query)],
+            limit=SEARCH_LIMIT + 1,
         )
         return {
             'results': [{

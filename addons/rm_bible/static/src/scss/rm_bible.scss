@@ -44,13 +44,11 @@
     }
 }
 
-// The two columns are top aligned as in the design: the reader sets the row
-// height, the navigation card only takes what its fields need.
-.o_rhema_bible_reader {
-    align-items: flex-start;
-}
-
+// Both columns run to the same height: the reader sets it and the navigation
+// card follows, with its fields staying at the top. The design mock-up let the
+// navigation card hug its content instead.
 .o_rhema_bible_card {
+    height: 100%;
     padding: 24px;
     background-color: #fff;
     border: 1px solid rgba(0, 0, 0, .08);
@@ -62,6 +60,15 @@
         font-size: 21px;
         font-weight: 600;
         color: #1A1A2E;
+    }
+
+    // Which Bible the visitor is reading: the version follows the page
+    // language, so it is stated rather than chosen.
+    .o_rhema_bible_version_name {
+        margin-left: 10px;
+        color: #6B6B7B;
+        font-size: 15px;
+        font-weight: 400;
     }
 }
 
@@ -186,19 +193,6 @@
         &:hover, &:focus-visible {
             background-color: rgba(243, 156, 18, .1);
         }
-
-        // Until the whole Bible is imported only some chapters hold text; the
-        // dot keeps a visitor from walking into empty chapters.
-        &.o_rhema_bible_option_filled::after {
-            content: "";
-            display: inline-block;
-            width: 6px;
-            height: 6px;
-            margin-left: 8px;
-            border-radius: 50%;
-            background-color: #F39C12;
-            vertical-align: middle;
-        }
     }
 }
 
@@ -223,6 +217,13 @@
         &:hover {
             background-color: rgba(243, 156, 18, .05);
         }
+    }
+
+    // The verse the navigation panel currently points at.
+    .o_rhema_bible_verse.o_rhema_bible_verse_active,
+    .o_rhema_bible_verse.o_rhema_bible_verse_active:hover {
+        background-color: rgba(243, 156, 18, .12);
+        box-shadow: inset 3px 0 0 #F39C12;
     }
 
     .o_rhema_bible_verse_number {
