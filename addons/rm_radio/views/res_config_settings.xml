@@ -22,8 +22,8 @@
                         <field name="rm_radio_stream_url" placeholder="https://stream.example.org/rhema"/>
                     </setting>
                     <setting id="rm_radio_tz" string="Station Timezone"
-                             help="Timezone the schedule is read against, so the program on air is the one on the church's clock rather than the visitor's. Leave empty for Indian/Antananarivo.">
-                        <field name="rm_radio_timezone" placeholder="Indian/Antananarivo"/>
+                             help="Timezone the schedule is read against, so the program on air is the one on the church's clock rather than the visitor's.">
+                        <field name="rm_radio_timezone"/>
                     </setting>
                 </block>
                 <block title="Social" name="rm_radio_social_setting_container">
