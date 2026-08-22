@@ -1,4 +1,7 @@
 from odoo import fields, models
+from odoo.addons.base.models.res_partner import _tz_get
+
+from .rm_radio_program import DEFAULT_TZ, TZ_PARAM
 
 
 class ResConfigSettings(models.TransientModel):
@@ -25,10 +28,13 @@ class ResConfigSettings(models.TransientModel):
         string='YouTube Channel',
         config_parameter='rm_radio.youtube_url',
     )
-    rm_radio_timezone = fields.Char(
+    # The same list the timezone on a user's form offers, so there is one set of
+    # names across the database and no way to save one the schedule cannot read.
+    rm_radio_timezone = fields.Selection(
+        _tz_get,
         string='Station Timezone',
-        config_parameter='rm_radio.timezone',
+        config_parameter=TZ_PARAM,
+        default=DEFAULT_TZ,
         help="Timezone the schedule is read against, so the program on air is the "
-             "one on the church's clock rather than the visitor's. "
-             "Defaults to Indian/Antananarivo.",
+             "one on the church's clock rather than the visitor's.",
     )
